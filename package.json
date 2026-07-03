@@ -1,0 +1,13 @@
+{
+  "name": "whatsapp-system-root",
+  "version": "1.0.0",
+  "description": "Root workspace configuration for WhatsApp System SaaS",
+  "scripts": {
+    "dev": "npm --prefix whatsapp-saas-frontend run dev",
+    "build": "npm --prefix whatsapp-saas-frontend run build",
+    "backend": "whatsapp-saas-backend/venv/Scripts/python whatsapp-saas-backend/manage.py runserver"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,20 @@
+/* Custom Brand Logo Styles for Django Unfold */
+.unfold-brand img,
+.unfold-brand svg,
+.unfold-brand picture img,
+a[href*="/admin/"] img {
+    background-color: #ffffff !important;
+    padding: 6px 14px !important;
+    border-radius: 8px !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid #f1f5f9 !important;
+    max-height: 44px !important;
+    width: auto !important;
+    object-contain: fill !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.unfold-brand img:hover,
+a[href*="/admin/"] img:hover {
+    transform: scale(1.02) !important;
+}
